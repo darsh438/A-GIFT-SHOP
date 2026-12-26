@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BDAY gift shop</title>
+<style>
+body{background-image: url("christmas-decoration-arrangement-with-ornaments-and-pine-on-light-green-background-free-photo.jpeg");
+background-size:cover;}
+.sub{display: flex;
+flex-direction: row;
+justify-content: space-between;
+color: rgb(0,0,0);
+text-transform: capitalize;
+font: oblique 20px monotype-corsiva;
+margin: 5px auto;
+padding: 15px;
+border: 10px solid black;}
+@media(max-width: 600){.sub{flex-direction: column;}}
+div{border: 10px solid black;
+padding: 15px;}
+.buy-all{border: 10px solid black;
+padding: 15px;
+background-color: gold;
+transition: transform 0.3s ease;}
+.buy-all:hover{background-color:red;}
+.buy-all:active{transform: scale(0.95);}
+</style>
+</head>
+<body>
+<div class= "sub">
+<div class= "bathroom">
+Bathroom subscription
+<h4>₹0.00/year</h4>
+</div>
+<div class="naughty">
+Naughty subscription
+<h4>₹0.00/year</h4>
+</div>
+<div class="home">
+Home subscription
+<h4>₹0.00/year</h4>
+</div>
+<div class="college">
+College subscription
+<h4>₹0.00/year</h4>
+</div>
+</div>
+<button onclick="alert('ORDER PLACED! Every order comes in 15 minutes')">
+<div class="buy-all">
+BUY ALL
+</div>
+</button>
+</body>
+</html>
+
